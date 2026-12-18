@@ -1,0 +1,72 @@
+:root {
+    --simaset-primary: #0d6efd;
+    --simaset-bg: #f4f6f9;
+    --simaset-card-radius: 0.75rem;
+}
+
+body {
+    background-color: var(--simaset-bg);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+main {
+    flex: 1;
+}
+
+.navbar-brand {
+    letter-spacing: 0.4px;
+}
+
+.card {
+    border: none;
+    border-radius: var(--simaset-card-radius);
+    box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.06);
+}
+
+.card-header {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+    border-top-left-radius: var(--simaset-card-radius) !important;
+    border-top-right-radius: var(--simaset-card-radius) !important;
+}
+
+.stat-card {
+    transition: transform 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0.35rem 0.85rem rgba(0, 0, 0, 0.08);
+}
+
+.table th {
+    font-weight: 600;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: #495057;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+.empty-state {
+    padding: 2rem 1rem;
+    color: #6c757d;
+    font-style: italic;
+}
+
+@media (max-width: 576px) {
+    .action-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 0.35rem;
+    }
+
+    .action-buttons .btn {
+        width: 100%;
+    }
+}
